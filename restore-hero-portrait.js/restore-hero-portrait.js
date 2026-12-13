@@ -1,1 +1,0 @@
-(()=>{const src="/1-hero-portrait.jpg";const apply=()=>document.querySelectorAll('img[alt="Portrait of Jai Pandey"]').forEach(img=>{if(img.getAttribute("src")!==src)img.src=src});apply();const root=document.getElementById("root");if(root)new MutationObserver(apply).observe(root,{attributes:true,attributeFilter:["src"],childList:true,subtree:true})})();
